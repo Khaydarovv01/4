@@ -1,0 +1,36 @@
+
+    body {
+      margin: 0;
+      padding: 20px;
+      background: #E0BFEF;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: sans-serif;
+    }
+    .wrapper {
+      background: #fff;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-gap: 20px;
+      border-radius: 8px;
+    }
+    .cell {
+      background: #8C4FCC;
+      border-radius: 8px;
+      height: 150px;
+      display: flex;
+      
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+    .box {
+      width: 30px;
+      height: 30px;
+      background: #F59E0B;
+      margin: 4px;
+      border-radius: 4px;
+    }
